@@ -14,6 +14,7 @@
   <ul class="nav-links">
     <li><a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active"{% endif %}>Home</a></li>
     <li><a href="{{ '/photo-gallery/' | relative_url }}"{% if page.url contains 'photo-gallery' %} class="active"{% endif %}>Photo Gallery</a></li>
+    <li><a href="{{ '/newsletter/' | relative_url }}"{% if page.url == '/newsletter/' %} class="active"{% endif %}>Newsletter</a></li>
     <li><a href="{{ '/about/' | relative_url }}"{% if page.url contains 'about' %} class="active"{% endif %}>About</a></li>
     <li><a href="{{ '/owner-information/' | relative_url }}"{% if page.url contains 'owner-information' %} class="active"{% endif %}>Owner Information</a></li>
   </ul>
@@ -24,6 +25,7 @@
 <footer>
   <div class="footer-links">
     <a href="{{ '/photo-gallery/' | relative_url }}">Photo Gallery</a>
+    <a href="{{ '/newsletter/' | relative_url }}">Newsletter</a>
     <a href="https://www.facebook.com/groups/chdesoto" target="_blank" rel="noopener">Find us on Facebook</a>
   </div>
   <p>Copyright &copy; 2026 Carriage Houses of Johnson County LLC &mdash; All Rights Reserved.</p>
